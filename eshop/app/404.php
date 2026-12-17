@@ -1,0 +1,1 @@
+<section class="empty-state"><p class="eyebrow">Ошибка 404</p><h1>Страница не найдена</h1><p>Такой страницы нет. Вернитесь в каталог магазина.</p><a class="button" href="/catalog">Открыть каталог</a></section>
